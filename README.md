@@ -1,4 +1,4 @@
-# Connected Visual Media Lifecycle
+# Connected Visual Media Lifecycle with AWS Cloudfront
 
 A dependency-free, GitHub Pages-ready prototype for a Cloudinary platform demo.
 
